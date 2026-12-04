@@ -1,6 +1,5 @@
 dataset/
-*.h5
 *.jpg
 *.jpeg
 *.png
-__pycache__/
+__pycache__/*.h5
