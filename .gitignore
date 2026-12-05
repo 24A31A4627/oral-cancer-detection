@@ -2,4 +2,9 @@ dataset/
 *.jpg
 *.jpeg
 *.png
-__pycache__/*.h5
+tf_env/
+__pycache__/
+*.pyc
+users.db
+oral_cancer_model.h5
+oral_cancer_saved_model/
