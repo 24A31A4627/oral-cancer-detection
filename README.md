@@ -1,7 +1,7 @@
   Oral Cancer Detection
 
 An Image-Based Oral Cancer Detection Project Using Machine Learning and Deep Learning.
-
+Live Link : https://oral-cancer-detection-a4xs.onrender.com
 ## About the Project
 
 OraScan is a machine learning-based web application developed as a B.Tech academic project. It explores the use of deep learning techniques to analyze oral cavity images and generate prediction scores related to oral cancer.
